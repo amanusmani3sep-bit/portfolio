@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aman Usmani | AI/ML Engineer • Full Stack Developer • Problem Solver</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Personal portfolio of Aman Usmani - AI/ML Engineer, Full Stack Developer, and Problem Solver from Agra, India. B.Tech CSE (AI & ML) student at GLA University with 9.33 CGPA and 211+ LeetCode problems solved.">
+  <meta name="keywords" content="Aman Usmani, AI Engineer, Machine Learning, Full Stack Developer, GLA University, LeetCode 1aman_usmani, Software Engineering, Agra India">
+  <meta name="author" content="Aman Usmani">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/amanusmani3sep-bit">
+  <meta property="og:title" content="Aman Usmani | AI/ML Engineer & Full Stack Developer">
+  <meta property="og:description" content="Building intelligent software through AI, full-stack development, and problem solving. B.Tech CSE (AI & ML) at GLA University.">
+  <meta property="og:image" content="assets/avatar.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aman Usmani | AI/ML Engineer & Full Stack Developer">
+  <meta name="twitter:description" content="Building intelligent software through AI, full-stack development, and problem solving.">
+  <meta name="twitter:image" content="assets/avatar.png">
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data (JSON-LD Schema) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Aman Usmani",
+    "jobTitle": "AI/ML Engineer & Full Stack Developer",
+    "alumniOf": "GLA University",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Agra",
+      "addressCountry": "India"
+    },
+    "email": "amanusmani3sep@gmail.com",
+    "sameAs": [
+      "https://github.com/amanusmani3sep-bit",
+      "https://www.linkedin.com/in/aman-usmani-bb9535364",
+      "https://leetcode.com/u/1aman_usmani/"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Ambient Floating Orbs & Background Grid -->
+  <div class="bg-grid-pattern"></div>
+  <div class="ambient-orb orb-1"></div>
+  <div class="ambient-orb orb-2"></div>
+  <div class="ambient-orb orb-3"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="navbar-container">
+      <a href="#hero" class="nav-brand">
+        <div class="brand-badge">AU</div>
+        <span>Aman Usmani</span>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#problem-solving" class="nav-link">Problem Solving</a></li>
+          <li><a href="#exploring" class="nav-link">Exploring</a></li>
+          <li><a href="#github" class="nav-link">GitHub</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary" style="padding:0.5rem 1.1rem;font-size:0.85rem;">Let's Connect</a>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <ul class="mobile-nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#problem-solving">Problem Solving</a></li>
+        <li><a href="#exploring">Exploring</a></li>
+        <li><a href="#github">GitHub</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        
+        <!-- Hero Left Copy -->
+        <div class="hero-content fade-up">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            Open for Opportunities & Collaborations
+          </div>
+
+          <h1 class="hero-title">
+            Hello, I'm <br>
+            <span class="gradient-text">Aman Usmani</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            AI/ML Engineer • Full Stack Developer • Problem Solver
+          </p>
+
+          <div class="typewriter-container">
+            <i data-lucide="terminal" style="width:20px;height:20px;color:var(--accent);"></i>
+            <span>Focused on</span>
+            <span class="typewriter-text" id="typewriterText">Solving Problems</span>
+          </div>
+
+          <p class="hero-description">
+            Second-year AI & ML student passionate about building technology that solves real-world problems through software engineering and artificial intelligence.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#about" class="btn btn-primary">
+              <span>View Journey</span>
+              <i data-lucide="arrow-right" style="width:18px;height:18px;"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <span>Connect With Me</span>
+            </a>
+            <a href="https://github.com/amanusmani3sep-bit" target="_blank" rel="noopener noreferrer" class="btn btn-outline" title="GitHub Profile">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right: Glassmorphism Avatar Card -->
+        <div class="hero-visual fade-up" style="animation-delay: 0.2s;">
+          <div class="profile-card">
+            <div class="avatar-wrapper">
+              <img src="assets/aman_profile.jpg" alt="Aman Usmani Profile" class="avatar-img">
+              <div class="avatar-overlay">
+                <div class="location-tag">
+                  <i data-lucide="map-pin" style="width:14px;height:14px;color:var(--accent);"></i>
+                  Agra, India
+                </div>
+                <div class="profile-status">🟢 Active Learner</div>
+              </div>
+            </div>
+
+            <div class="profile-info">
+              <div class="profile-header">
+                <span class="profile-name">Aman Usmani</span>
+                <span style="font-family:var(--font-mono);font-size:0.8rem;color:var(--text-secondary);">B.Tech CSE (AI/ML)</span>
+              </div>
+
+              <div class="code-snippet-box">
+                <div class="code-line">
+                  <span class="code-keyword">const</span> developer = {
+                </div>
+                <div class="code-line" style="padding-left:1rem;">
+                  cgpa: <span class="code-val">9.33</span>,
+                </div>
+                <div class="code-line" style="padding-left:1rem;">
+                  problemsSolved: <span class="code-val">211</span>,
+                </div>
+                <div class="code-line" style="padding-left:1rem;">
+                  passion: <span class="code-string">"Intelligent Systems"</span>
+                </div>
+                <div class="code-line">};</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section ("Who I Am") -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-badge">
+          <i data-lucide="user"></i>
+          NARRATIVE
+        </div>
+        <h2 class="section-title">Who I Am</h2>
+        <p class="section-description">
+          Building intelligent software through AI, full-stack development, and problem solving.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Story Narrative Card -->
+        <div class="glass-card about-text-card fade-up">
+          <p>
+            I am a second-year undergraduate student pursuing B.Tech in Computer Science with specialization in <strong>Artificial Intelligence and Machine Learning</strong> at GLA University.
+          </p>
+          <p>
+            My journey into technology started with a desire to solve real-world problems through software. What began as curiosity soon became a passion for building products, understanding complex systems, and continuously learning.
+          </p>
+          <p>
+            I am particularly fascinated by Artificial Intelligence because I believe it will shape the future of technology. Alongside AI, I enjoy full-stack development and problem solving, constantly exploring how software can improve people's lives.
+          </p>
+          <p>
+            What makes me different is that my interest in technology comes from genuine curiosity and enjoyment. I love learning, building, and growing through challenges with an ultimate goal to become an engineer who creates intelligent systems that positively impact society.
+          </p>
+        </div>
+
+        <!-- Pillar Cards Grid -->
+        <div class="about-pillars fade-up" style="animation-delay:0.2s;">
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <i data-lucide="brain"></i>
+            </div>
+            <h3 class="pillar-title">AI & ML Focus</h3>
+            <p class="pillar-desc">Passionate about neural networks, data modeling, predictive analytics, and generative AI systems.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon purple">
+              <i data-lucide="code-2"></i>
+            </div>
+            <h3 class="pillar-title">Full Stack Web</h3>
+            <p class="pillar-desc">Crafting responsive, user-centric web applications backed by modern database architectures.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon purple">
+              <i data-lucide="cpu"></i>
+            </div>
+            <h3 class="pillar-title">Problem Solver</h3>
+            <p class="pillar-desc">211+ LeetCode algorithmic solutions driven by clean logic and optimized data structures.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <i data-lucide="rocket"></i>
+            </div>
+            <h3 class="pillar-title">Continuous Growth</h3>
+            <p class="pillar-desc">High academic rigor (9.33 CGPA) paired with hands-on technical certifications and continuous learning.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Education Timeline Section -->
+  <section id="education" class="section-padding" style="background: rgba(17, 24, 39, 0.3);">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-badge">
+          <i data-lucide="graduation-cap"></i>
+          ACADEMICS
+        </div>
+        <h2 class="section-title">Education Timeline</h2>
+        <p class="section-description">
+          A track record of academic excellence, computer science foundation, and specialized AI training.
+        </p>
+      </div>
+
+      <div class="timeline-container">
+        
+        <!-- B.Tech Card -->
+        <div class="timeline-item fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-badge">2025 - Expected 2029</span>
+            <h3 class="timeline-title">B.Tech in Computer Science Engineering</h3>
+            <div class="timeline-institution">
+              <i data-lucide="building-2" style="width:16px;height:16px;color:var(--accent);"></i>
+              GLA University • Specialization in AI & ML
+            </div>
+            <p style="font-size:0.9rem;color:var(--text-secondary);line-height:1.5;">
+              Focusing on Data Structures, Algorithms, Machine Learning, Artificial Intelligence, Database Management, and Software Engineering.
+            </p>
+            <div class="timeline-metric">
+              <div>
+                <span style="font-size:0.8rem;color:var(--text-secondary);">Academic Performance: </span>
+                <span class="metric-highlight">CGPA 9.33</span>
+              </div>
+              <span class="metric-tag">🌟 Top Academic Performer</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Class 12 Card -->
+        <div class="timeline-item fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-badge">Completed 2025</span>
+            <h3 class="timeline-title">Senior Secondary Education (Class XII)</h3>
+            <div class="timeline-institution">
+              <i data-lucide="school" style="width:16px;height:16px;color:var(--accent-secondary);"></i>
+              Milton Public School
+            </div>
+            <p style="font-size:0.9rem;color:var(--text-secondary);line-height:1.5;">
+              Rigorous coursework in Science, Physics, Chemistry, and Advanced Mathematics laying the groundwork for engineering.
+            </p>
+            <div class="timeline-metric">
+              <div>
+                <span style="font-size:0.8rem;color:var(--text-secondary);">Score Achieved: </span>
+                <span class="metric-highlight" style="color:var(--accent-secondary);">92.0%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Class 10 Card -->
+        <div class="timeline-item fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-badge">Completed 2023</span>
+            <h3 class="timeline-title">Secondary Education (Class X)</h3>
+            <div class="timeline-institution">
+              <i data-lucide="award" style="width:16px;height:16px;color:var(--accent);"></i>
+              RCS Memorial College
+            </div>
+            <p style="font-size:0.9rem;color:var(--text-secondary);line-height:1.5;">
+              Strong foundational academics with high distinction in Mathematics and Science subjects.
+            </p>
+            <div class="timeline-metric">
+              <div>
+                <span style="font-size:0.8rem;color:var(--text-secondary);">Score Achieved: </span>
+                <span class="metric-highlight">84.3%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section-padding">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-badge">
+          <i data-lucide="shield-check"></i>
+          CREDENTIALS
+        </div>
+        <h2 class="section-title">Industry Certifications</h2>
+        <p class="section-description">
+          Verified industry achievements in cloud computing, database innovation, and AI strategies.
+        </p>
+      </div>
+
+      <div class="certs-grid">
+        
+        <!-- Cert 1 -->
+        <div class="glass-card cert-card fade-up">
+          <div class="cert-header">
+            <div class="cert-icon">
+              <i data-lucide="cloud"></i>
+            </div>
+            <div>
+              <h3 class="cert-title">Microsoft Azure Fundamentals</h3>
+              <p class="cert-issuer">Microsoft Credential</p>
+            </div>
+          </div>
+          <p class="cert-body">
+            Validates foundational knowledge of cloud services, Azure architecture, security, governance, and cloud management fundamentals.
+          </p>
+          <div class="cert-footer">
+            <a href="https://www.credly.com/badges/675b6121-dd52-4fe6-aa15-33411fc9e640/public_url" target="_blank" rel="noopener noreferrer" class="cert-link">
+              <span>Verify Credential on Credly</span>
+              <i data-lucide="external-link" style="width:14px;height:14px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cert 2 -->
+        <div class="glass-card cert-card fade-up" style="animation-delay:0.15s;">
+          <div class="cert-header">
+            <div class="cert-icon" style="color:var(--accent-secondary);background:rgba(245,158,11,0.12);">
+              <i data-lucide="database"></i>
+            </div>
+            <div>
+              <h3 class="cert-title">AI and Innovation: How MongoDB Enables a Resilient AI Strategy</h3>
+              <p class="cert-issuer">MongoDB Credential</p>
+            </div>
+          </div>
+          <p class="cert-body">
+            Covers vector search integration, document database architectures, real-time context retrieval, and enterprise AI deployment strategies.
+          </p>
+          <div class="cert-footer">
+            <a href="https://www.credly.com/badges/3454ccb5-090f-4651-9808-8136b2a10f84/public_url" target="_blank" rel="noopener noreferrer" class="cert-link" style="color:var(--accent-secondary);">
+              <span>Verify Credential on Credly</span>
+              <i data-lucide="external-link" style="width:14px;height:14px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cert 3 (Coming Soon) -->
+        <div class="glass-card cert-card fade-up" style="animation-delay:0.3s;">
+          <div class="cert-header">
+            <div class="cert-icon" style="color:var(--success);background:rgba(34,197,94,0.12);">
+              <i data-lucide="sparkles"></i>
+            </div>
+            <div>
+              <h3 class="cert-title">Advanced Machine Learning & Deep Learning</h3>
+              <p class="cert-issuer">In Progress</p>
+            </div>
+          </div>
+          <p class="cert-body">
+            Currently pursuing additional specialized industry certifications in Neural Networks, Deep Learning, and System Design.
+          </p>
+          <div class="cert-footer">
+            <span style="font-family:var(--font-mono);font-size:0.85rem;color:var(--success);display:flex;align-items:center;gap:0.4rem;">
+              <span class="pulse-dot"></span> Currently Pursuing
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section (Interactive Tech Badges) -->
+  <section id="skills" class="section-padding" style="background: rgba(17, 24, 39, 0.3);">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-badge">
+          <i data-lucide="code"></i>
+          TECHNICAL PROFICIENCY
+        </div>
+        <h2 class="section-title">Skills & Technologies</h2>
+        <p class="section-description">
+          Core technical competencies across programming languages, AI & machine learning frameworks, databases, and developer tools.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        
+        <!-- Programming Languages -->
+        <div class="glass-card skill-category-card fade-up">
+          <h3 class="category-title">
+            <i data-lucide="file-code" class="category-icon"></i>
+            Programming Languages
+          </h3>
+          <div class="interactive-skills-wrap">
+            <div class="interactive-skill-badge">
+              <i data-lucide="code-2"></i>
+              <span>Java</span>
+            </div>
+            <div class="interactive-skill-badge">
+              <i data-lucide="terminal"></i>
+              <span>Python</span>
+            </div>
+            <div class="interactive-skill-badge">
+              <i data-lucide="braces"></i>
+              <span>JavaScript</span>
+            </div>
+            <div class="interactive-skill-badge">
+              <i data-lucide="layout"></i>
+              <span>HTML</span>
+            </div>
+            <div class="interactive-skill-badge">
+              <i data-lucide="palette"></i>
+              <span>CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI & Machine Learning -->
+        <div class="glass-card skill-category-card fade-up" style="animation-delay:0.15s;">
+          <h3 class="category-title">
+            <i data-lucide="bot" class="category-icon" style="color:var(--accent-secondary);"></i>
+            AI & Machine Learning
+          </h3>
+          <div class="interactive-skills-wrap">
+            <div class="interactive-skill-badge">
+              <i data-lucide="binary"></i>
+              <span>NumPy</span>
+            </div>
+            <div class="interactive-skill-badge">
+              <i data-lucide="table"></i>
+              <span>Pandas</span>
+            </div>
+            <div class="interactive-skill-badge">
+              <i data-lucide="cpu"></i>
+              <span>Scikit-Learn</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Databases -->
+        <div class="glass-card skill-category-card fade-up" style="animation-delay:0.3s;">
+          <h3 class="category-title">
+            <i data-lucide="database" class="category-icon"></i>
+            Databases & Storage
+          </h3>
+          <div class="interactive-skills-wrap">
+            <div class="interactive-skill-badge">
+              <i data-lucide="database"></i>
+              <span>MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Developer Tools -->
+        <div class="glass-card skill-category-card fade-up" style="animation-delay:0.45s;">
+          <h3 class="category-title">
+            <i data-lucide="wrench" class="category-icon" style="color:var(--accent-secondary);"></i>
+            Developer Tools
+          </h3>
+          <div class="interactive-skills-wrap">
+            <div class="interactive-skill-badge">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>GitHub</span>
+            </div>
+            <div class="interactive-skill-badge">
+              <i data-lucide="send"></i>
+              <span>Postman</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem Solving Section (LeetCode Stats & Counters) -->
+  <section id="problem-solving" class="section-padding">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-badge">
+          <i data-lucide="binary"></i>
+          ALGORITHMIC MASTERY
+        </div>
+        <h2 class="section-title">Problem Solving Journey</h2>
+        <p class="section-description">
+          Demonstrated mastery in data structures, time complexity optimization, and problem-solving metrics.
+        </p>
+      </div>
+
+      <!-- Animated Stats Cards Grid -->
+      <div class="problem-stats-grid fade-up">
+        
+        <div class="stat-card">
+          <div class="stat-number stat-easy counter-val" data-target="154">0</div>
+          <div class="stat-label">LeetCode Easy</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-number stat-medium counter-val" data-target="53">0</div>
+          <div class="stat-label">LeetCode Medium</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-number stat-hard counter-val" data-target="4">0</div>
+          <div class="stat-label">LeetCode Hard</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-number stat-total counter-val" data-target="211">0</div>
+          <div class="stat-label">Total Solved</div>
+        </div>
+
+      </div>
+
+      <!-- Streak & Favorite Topics -->
+      <div class="problem-details-grid fade-up" style="animation-delay:0.2s;">
+        
+        <div class="glass-card streak-card">
+          <div class="streak-icon">
+            <i data-lucide="flame"></i>
+          </div>
+          <div class="streak-info">
+            <h4>Consistency & Streaks</h4>
+            <p style="font-size:0.875rem;color:var(--text-secondary);margin-bottom:0.75rem;">
+              Daily commitment to algorithmic problem solving and logic refining.
+            </p>
+            <div class="streak-metrics">
+              <div>Current Streak: <strong style="color:var(--accent);" class="counter-val" data-target="16">0</strong> Days</div>
+              <div>Max Streak: <strong style="color:var(--accent);" class="counter-val" data-target="16">0</strong> Days</div>
+            </div>
+            <a href="https://leetcode.com/u/1aman_usmani/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top:1.2rem;font-size:0.85rem;padding:0.6rem 1.2rem;">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.17 5.79a1.374 1.374 0 0 0-.007 1.944 1.374 1.374 0 0 0 1.944.006l5.352-5.352A1.374 1.374 0 0 0 13.483 0zm-3.8 4.22a.96.96 0 0 0-.678.28L4.654 8.851a4.84 4.84 0 0 0 0 6.845l4.351 4.351a4.84 4.84 0 0 0 6.845 0l4.351-4.351a.96.96 0 0 0-1.358-1.358l-4.351 4.351a2.92 2.92 0 0 1-4.129 0l-4.351-4.351a2.92 2.92 0 0 1 0-4.129l4.351-4.351a.96.96 0 0 0-.678-1.637zM16.4 10.3a.96.96 0 1 0 0 1.92h5.6a.96.96 0 1 0 0-1.92H16.4z"/></svg>
+              <span>View LeetCode Profile (@1aman_usmani)</span>
+              <i data-lucide="external-link" style="width:14px;height:14px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="glass-card topics-card">
+          <h4>Favorite Algorithmic Topics</h4>
+          <div class="topics-pills">
+            <span class="topic-pill">Arrays</span>
+            <span class="topic-pill">Strings</span>
+            <span class="topic-pill">Bit Manipulation</span>
+            <span class="topic-pill">Sliding Window</span>
+            <span class="topic-pill">Two Pointer</span>
+            <span class="topic-pill">Recursion</span>
+            <span class="topic-pill">Binary Search</span>
+            <span class="topic-pill">Mathematics</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Current Learning Section ("Currently Exploring") -->
+  <section id="exploring" class="section-padding" style="background: rgba(17, 24, 39, 0.3);">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-badge">
+          <i data-lucide="compass"></i>
+          HORIZONS
+        </div>
+        <h2 class="section-title">Currently Exploring</h2>
+        <p class="section-description">
+          Continuously expanding skills across modern AI paradigms, full-stack ecosystems, and core engineering fundamentals.
+        </p>
+      </div>
+
+      <div class="exploring-grid">
+        
+        <div class="glass-card exploring-card fade-up">
+          <div class="exploring-icon">
+            <i data-lucide="brain-circuit"></i>
+          </div>
+          <div>
+            <h3 class="exploring-title">Artificial Intelligence</h3>
+            <div class="exploring-status">
+              <span class="pulse-dot"></span> Active Research
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card exploring-card fade-up" style="animation-delay:0.1s;">
+          <div class="exploring-icon">
+            <i data-lucide="sparkles"></i>
+          </div>
+          <div>
+            <h3 class="exploring-title">Generative AI & LLMs</h3>
+            <div class="exploring-status">
+              <span class="pulse-dot"></span> RAG & Prompt Design
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card exploring-card fade-up" style="animation-delay:0.2s;">
+          <div class="exploring-icon">
+            <i data-lucide="network"></i>
+          </div>
+          <div>
+            <h3 class="exploring-title">Deep Learning</h3>
+            <div class="exploring-status">
+              <span class="pulse-dot"></span> Neural Networks
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card exploring-card fade-up" style="animation-delay:0.3s;">
+          <div class="exploring-icon">
+            <i data-lucide="layers"></i>
+          </div>
+          <div>
+            <h3 class="exploring-title">Full Stack Development</h3>
+            <div class="exploring-status">
+              <span class="pulse-dot"></span> Modern Web Apps
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card exploring-card fade-up" style="animation-delay:0.4s;">
+          <div class="exploring-icon">
+            <i data-lucide="cpu"></i>
+          </div>
+          <div>
+            <h3 class="exploring-title">Data Structures & Algorithms</h3>
+            <div class="exploring-status">
+              <span class="pulse-dot"></span> Advanced Optimization
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card exploring-card fade-up" style="animation-delay:0.5s;">
+          <div class="exploring-icon">
+            <i data-lucide="boxes"></i>
+          </div>
+          <div>
+            <h3 class="exploring-title">System Design Fundamentals</h3>
+            <div class="exploring-status">
+              <span class="pulse-dot"></span> Scalable Systems
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card exploring-card fade-up" style="animation-delay:0.6s;">
+          <div class="exploring-icon">
+            <i data-lucide="workflow"></i>
+          </div>
+          <div>
+            <h3 class="exploring-title">Machine Learning Pipelines</h3>
+            <div class="exploring-status">
+              <span class="pulse-dot"></span> Data Preprocessing
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GitHub Section (Live API Integration) -->
+  <section id="github" class="section-padding">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-badge">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          OPEN SOURCE
+        </div>
+        <h2 class="section-title">GitHub Integration</h2>
+        <p class="section-description">
+          Live open-source activity, repository insights, and language statistics powered by GitHub REST API.
+        </p>
+      </div>
+
+      <div class="github-container fade-up">
+        <!-- Live Profile Header -->
+        <div class="glass-card github-profile-bar" id="ghProfileCard">
+          <div class="gh-user-info">
+            <div class="brand-badge" style="width:50px;height:50px;font-size:1.2rem;">AU</div>
+            <div class="gh-meta">
+              <h3>Loading GitHub Profile...</h3>
+              <p>Fetching real-time profile data for @amanusmani3sep-bit</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Repos Grid -->
+        <div class="repos-grid" id="ghReposGrid">
+          <!-- Dynamic JS Injection -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Section -->
+  <section id="projects" class="section-padding" style="background: rgba(17, 24, 39, 0.3);">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-badge">
+          <i data-lucide="layers"></i>
+          FEATURED WORK
+        </div>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-description">
+          Live production software engineering projects and intelligent web applications.
+        </p>
+      </div>
+
+      <!-- Live Featured Project Card -->
+      <div class="glass-card fade-up" style="border: 1px solid var(--accent-glow);">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem; margin-bottom:1.25rem;">
+          <div>
+            <span class="roadmap-status" style="background:rgba(34, 197, 94, 0.15); color:var(--success); border-color:rgba(34,197,94,0.3);">
+              <span class="pulse-dot"></span> Live Project
+            </span>
+            <h3 style="font-size:1.6rem; font-weight:800; margin-top:0.75rem;">📊 Sales Analytics Dashboard</h3>
+          </div>
+          <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+            <a href="https://amanusmani3sep-bit.github.io/sales_dasboard/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding:0.6rem 1.2rem; font-size:0.85rem;">
+              <span>Live Demo</span>
+              <i data-lucide="external-link" style="width:14px;height:14px;"></i>
+            </a>
+            <a href="https://github.com/AmanUsmani3sep-bit/sales_dasboard" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding:0.6rem 1.2rem; font-size:0.85rem;">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>Repository</span>
+            </a>
+            <a href="amanusmani3sep-bit-sales_dasboard/index.html" target="_blank" class="btn btn-secondary" style="padding:0.6rem 1.2rem; font-size:0.85rem;">
+              <span>Local View</span>
+            </a>
+          </div>
+        </div>
+
+        <p style="color:var(--text-secondary); font-size:1.05rem; line-height:1.7; margin-bottom:1.5rem;">
+          A modern, responsive Sales Analytics Dashboard built using <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong>. Provides real-time sales insights through interactive charts, KPI cards, leaderboards, and downloadable reports.
+        </p>
+
+        <div style="display:flex; flex-wrap:wrap; gap:0.6rem; font-family:var(--font-mono); font-size:0.85rem;">
+          <span class="topic-pill" style="color:var(--accent); border-color:var(--accent); background:rgba(59,130,246,0.15);">HTML</span>
+          <span class="topic-pill" style="color:var(--accent); border-color:var(--accent); background:rgba(59,130,246,0.15);">CSS</span>
+          <span class="topic-pill" style="color:var(--accent); border-color:var(--accent); background:rgba(59,130,246,0.15);">JavaScript</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-badge">
+          <i data-lucide="send"></i>
+          GET IN TOUCH
+        </div>
+        <h2 class="section-title">Let's Build Something Meaningful Together</h2>
+        <p class="section-description">
+          Whether you're looking for an AI/ML engineering intern, full-stack collaborator, or problem solver, feel free to reach out.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        
+        <!-- Contact Info Cards (Centered Titles & Official Brand Colors - Requirement #2) -->
+        <div class="contact-info-card fade-up">
+          <div class="contact-heading">
+            <h3>Contact Information</h3>
+            <p>I am always open to discussing new projects, intelligent systems, or technical opportunities.</p>
+          </div>
+
+          <div class="contact-methods">
+            
+            <!-- Email Item -->
+            <a href="mailto:amanusmani3sep@gmail.com" class="contact-item" title="Email: amanusmani3sep@gmail.com">
+              <div class="contact-icon brand-email">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </div>
+              <div class="contact-details-centered">
+                <h5>EMAIL ADDRESS</h5>
+              </div>
+            </a>
+
+            <!-- GitHub Item -->
+            <a href="https://github.com/amanusmani3sep-bit" target="_blank" rel="noopener noreferrer" class="contact-item" title="GitHub: amanusmani3sep-bit">
+              <div class="contact-icon brand-github">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </div>
+              <div class="contact-details-centered">
+                <h5>GITHUB PROFILE</h5>
+              </div>
+            </a>
+
+            <!-- LinkedIn Item -->
+            <a href="https://www.linkedin.com/in/aman-usmani-bb9535364" target="_blank" rel="noopener noreferrer" class="contact-item" title="LinkedIn: aman-usmani">
+              <div class="contact-icon brand-linkedin">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.74a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24z"/></svg>
+              </div>
+              <div class="contact-details-centered">
+                <h5>LINKEDIN NETWORK</h5>
+              </div>
+            </a>
+
+            <!-- LeetCode Item -->
+            <a href="https://leetcode.com/u/1aman_usmani/" target="_blank" rel="noopener noreferrer" class="contact-item" title="LeetCode: 1aman_usmani">
+              <div class="contact-icon brand-leetcode">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.17 5.79a1.374 1.374 0 0 0-.007 1.944 1.374 1.374 0 0 0 1.944.006l5.352-5.352A1.374 1.374 0 0 0 13.483 0zm-3.8 4.22a.96.96 0 0 0-.678.28L4.654 8.851a4.84 4.84 0 0 0 0 6.845l4.351 4.351a4.84 4.84 0 0 0 6.845 0l4.351-4.351a.96.96 0 0 0-1.358-1.358l-4.351 4.351a2.92 2.92 0 0 1-4.129 0l-4.351-4.351a2.92 2.92 0 0 1 0-4.129l4.351-4.351a.96.96 0 0 0-.678-1.637zM16.4 10.3a.96.96 0 1 0 0 1.92h5.6a.96.96 0 1 0 0-1.92H16.4z"/></svg>
+              </div>
+              <div class="contact-details-centered">
+                <h5>LEETCODE PROFILE</h5>
+              </div>
+            </a>
+
+            <!-- Location Item -->
+            <div class="contact-item">
+              <div class="contact-icon brand-location">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div class="contact-details-centered">
+                <h5>LOCATION: AGRA, INDIA</h5>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Glass Contact Form -->
+        <div class="glass-card fade-up" style="animation-delay:0.2s;">
+          <form id="portfolioContactForm" class="contact-form">
+            
+            <div class="form-group">
+              <label for="formName" class="form-label">Your Name</label>
+              <input type="text" id="formName" class="form-input" placeholder="e.g. Alex Morgan" required>
+            </div>
+
+            <div class="form-group">
+              <label for="formEmail" class="form-label">Your Email</label>
+              <input type="email" id="formEmail" class="form-input" placeholder="e.g. alex@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="formMessage" class="form-label">Message</label>
+              <textarea id="formMessage" class="form-textarea" placeholder="Hi Aman, I'd like to talk about..." required></textarea>
+            </div>
+
+            <div id="formFeedback" class="form-feedback"></div>
+
+            <button type="submit" class="btn btn-primary" id="formSubmitBtn" style="width:100%;">
+              <span>Send Message</span>
+              <i data-lucide="send" style="width:16px;height:16px;"></i>
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="brand-badge" style="width:44px;height:44px;font-size:1.1rem;">AU</div>
+        
+        <p class="footer-quote">
+          "Technology becomes meaningful when it solves real human problems."
+        </p>
+
+        <div class="footer-socials">
+          <a href="https://github.com/amanusmani3sep-bit" target="_blank" rel="noopener noreferrer" class="social-link brand-github" title="GitHub Profile">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/aman-usmani-bb9535364" target="_blank" rel="noopener noreferrer" class="social-link brand-linkedin" title="LinkedIn Profile">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.74a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24z"/></svg>
+          </a>
+          <a href="https://leetcode.com/u/1aman_usmani/" target="_blank" rel="noopener noreferrer" class="social-link brand-leetcode" title="LeetCode Profile">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.17 5.79a1.374 1.374 0 0 0-.007 1.944 1.374 1.374 0 0 0 1.944.006l5.352-5.352A1.374 1.374 0 0 0 13.483 0zm-3.8 4.22a.96.96 0 0 0-.678.28L4.654 8.851a4.84 4.84 0 0 0 0 6.845l4.351 4.351a4.84 4.84 0 0 0 6.845 0l4.351-4.351a.96.96 0 0 0-1.358-1.358l-4.351 4.351a2.92 2.92 0 0 1-4.129 0l-4.351-4.351a2.92 2.92 0 0 1 0-4.129l4.351-4.351a.96.96 0 0 0-.678-1.637zM16.4 10.3a.96.96 0 1 0 0 1.92h5.6a.96.96 0 1 0 0-1.92H16.4z"/></svg>
+          </a>
+          <a href="mailto:amanusmani3sep@gmail.com" class="social-link brand-email" title="Send Email">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </a>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Aman Usmani. Crafted with Precision & Artificial Intelligence.</p>
+          <button class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'});">
+            <span>Back to top</span>
+            <i data-lucide="arrow-up" style="width:14px;height:14px;"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Initialization -->
+  <script src="script.js"></script>
+  <script>
+    // Initialize Lucide Icons
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+  </script>
+</body>
+</html>
